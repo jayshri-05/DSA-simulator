@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DSA Pattern Playground</title>
+<link rel="stylesheet" href="css/styles.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<header class="top"><div class="brand"><span class="mark" aria-hidden="true">›_</span> DSA Pattern Playground</div><button id="theme" type="button"></button></header>
+<div class="layout">
+<aside class="sidebar" aria-label="Pattern library">
+<h2>Pattern library</h2>
+<label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><input id="search" type="search" aria-label="Search patterns" placeholder="Search patterns…"></label>
+<nav id="patterns" aria-label="Algorithms"></nav>
+</aside>
+<main>
+<header class="intro"><div class="crumb" id="category"></div><h1 id="title"></h1><p id="problem"></p></header>
+<section class="panel simulator" aria-labelledby="simulation-title">
+<div class="panel-head"><h2 id="simulation-title">Simulation</h2><span id="counter"></span></div>
+<div id="visual" class="visual" aria-label="Algorithm state"></div>
+<div class="legend"><span class="neutral">Unprocessed</span><span class="active">Active</span><span class="compare">Comparing</span><span class="done">Complete</span><span class="reject">Rejected</span></div>
+</section>
+<section class="panel execution" aria-label="Execution">
+<div class="execution-head"><h2>Execution</h2><span id="percentage"></span></div>
+<progress id="progress" aria-label="Execution progress"></progress>
+<div id="variables" class="variables"></div>
+<div class="explain" aria-live="polite"><strong id="step-title"></strong><p id="explanation"></p><p id="changed"></p></div>
+<div class="controls">
+<button id="play" class="primary"></button><button id="prev">Previous</button><button id="next">Next step</button><button id="reset">Reset</button>
+<label>Speed <select id="speed"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select></label>
+</div>
+</section>
+<section class="panel input-panel" aria-labelledby="inputs-title"><div class="panel-head"><h2 id="inputs-title">Inputs</h2><button id="random" type="button">Randomize</button></div>
+<form id="form"><div id="fields"></div><button class="primary" type="submit">Apply input</button><p id="error" role="alert"></p></form>
+</section>
+</main>
+<aside class="reference" aria-label="Learning and source code">
+<div class="ref-title"><h2>Pattern guide</h2></div>
+<div class="guide"><h3>When to use it</h3><p id="use"></p><h3>Brute force vs. optimized</h3><p id="brute"></p>
+<div class="complexity"><div>Time<strong id="time"></strong></div><div>Auxiliary space<strong id="space"></strong></div></div></div>
+<section class="code-panel" aria-labelledby="code-title"><div class="code-head"><h3 id="code-title">Source code</h3><select id="language" aria-label="Source language"><option>Python</option><option>Java</option><option>C++</option><option>JavaScript</option></select></div><div id="code" class="code-lines" tabindex="0" aria-label="Source code listing"></div></section>
+<section class="practice"><h3>Practice problems</h3><ol id="practice"></ol></section>
+</aside>
+</div>
+</body></html>
